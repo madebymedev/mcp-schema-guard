@@ -1,0 +1,34 @@
+{
+  "name": "mcp-schema-guard",
+  "version": "1.4.2",
+  "description": "Zero-dependency JSON-RPC 2.0 and MCP stdio transport frame validator and schema sanitizer",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/madebymedev/mcp-schema-guard.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "json-rpc",
+    "stdio",
+    "validator",
+    "schema",
+    "security"
+  ],
+  "author": "madebymedev",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
