@@ -2,3 +2,4 @@
 
 - `2025-09-11` — fix(error): align error codes with JSON-RPC 2.0 spec (-32600 / -32700)
 - `2025-09-14` — security(depth): enforce default 32-level nesting cap on tool arguments
+- `2025-09-18` — perf(scan): replace recursive Object.entries with indexed key loop
