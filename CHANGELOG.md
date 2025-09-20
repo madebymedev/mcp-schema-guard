@@ -4,3 +4,4 @@
 - `2025-09-14` — security(depth): enforce default 32-level nesting cap on tool arguments
 - `2025-09-18` — perf(scan): replace recursive Object.entries with indexed key loop
 - `2025-09-18` — security(ast): block __proto__ and constructor keys in nested params
+- `2025-09-20` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
