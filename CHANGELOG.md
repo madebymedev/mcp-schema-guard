@@ -7,3 +7,4 @@
 - `2025-09-20` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
 - `2025-09-21` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
 - `2025-09-22` — refactor(validator): extract checkDepthAndKeys helper for clarity
+- `2025-09-22` — fix(error): align error codes with JSON-RPC 2.0 spec (-32600 / -32700)
