@@ -9,3 +9,4 @@
 - `2025-09-22` — refactor(validator): extract checkDepthAndKeys helper for clarity
 - `2025-09-22` — fix(error): align error codes with JSON-RPC 2.0 spec (-32600 / -32700)
 - `2025-09-25` — refactor(validator): extract checkDepthAndKeys helper for clarity
+- `2025-09-27` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
