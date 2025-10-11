@@ -15,3 +15,4 @@
 - `2025-10-03` — fix(error): align error codes with JSON-RPC 2.0 spec (-32600 / -32700)
 - `2025-10-03` — fix(parser): guard against zero-length buffer slice on EOF
 - `2025-10-09` — feat(types): add TypeScript declaration definitions for ValidationOptions
+- `2025-10-11` — feat(types): add TypeScript declaration definitions for ValidationOptions
