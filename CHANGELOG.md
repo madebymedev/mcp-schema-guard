@@ -16,3 +16,4 @@
 - `2025-10-03` — fix(parser): guard against zero-length buffer slice on EOF
 - `2025-10-09` — feat(types): add TypeScript declaration definitions for ValidationOptions
 - `2025-10-11` — feat(types): add TypeScript declaration definitions for ValidationOptions
+- `2025-10-15` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
