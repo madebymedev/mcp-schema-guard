@@ -19,3 +19,4 @@
 - `2025-10-15` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
 - `2025-10-17` — refactor(validator): extract checkDepthAndKeys helper for clarity
 - `2025-10-21` — feat(types): add TypeScript declaration definitions for ValidationOptions
+- `2025-10-24` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
