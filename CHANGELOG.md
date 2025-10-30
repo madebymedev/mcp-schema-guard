@@ -21,3 +21,4 @@
 - `2025-10-21` — feat(types): add TypeScript declaration definitions for ValidationOptions
 - `2025-10-24` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
 - `2025-10-25` — fix(error): align error codes with JSON-RPC 2.0 spec (-32600 / -32700)
+- `2025-10-30` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
