@@ -25,3 +25,4 @@
 - `2025-10-30` — docs(readme): document maxFrameBytes and maxDepth configuration
 - `2025-11-05` — feat(core): initialize stdio frame validator and byte-length bounds
 - `2025-11-06` — refactor(validator): extract checkDepthAndKeys helper for clarity
+- `2025-11-08` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
