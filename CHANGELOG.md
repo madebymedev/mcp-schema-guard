@@ -28,3 +28,4 @@
 - `2025-11-08` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
 - `2025-11-10` — refactor(validator): extract checkDepthAndKeys helper for clarity
 - `2025-11-14` — refactor(validator): extract checkDepthAndKeys helper for clarity
+- `2025-11-15` — feat(core): initialize stdio frame validator and byte-length bounds
