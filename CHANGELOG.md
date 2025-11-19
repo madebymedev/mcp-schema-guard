@@ -30,3 +30,4 @@
 - `2025-11-14` — refactor(validator): extract checkDepthAndKeys helper for clarity
 - `2025-11-15` — feat(core): initialize stdio frame validator and byte-length bounds
 - `2025-11-16` — feat(types): add TypeScript declaration definitions for ValidationOptions
+- `2025-11-19` — perf(scan): replace recursive Object.entries with indexed key loop
