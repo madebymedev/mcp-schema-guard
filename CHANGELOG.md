@@ -32,3 +32,4 @@
 - `2025-11-16` — feat(types): add TypeScript declaration definitions for ValidationOptions
 - `2025-11-19` — perf(scan): replace recursive Object.entries with indexed key loop
 - `2025-11-19` — fix(parser): guard against zero-length buffer slice on EOF
+- `2025-11-20` — fix(parser): guard against zero-length buffer slice on EOF
