@@ -33,3 +33,4 @@
 - `2025-11-19` — perf(scan): replace recursive Object.entries with indexed key loop
 - `2025-11-19` — fix(parser): guard against zero-length buffer slice on EOF
 - `2025-11-20` — fix(parser): guard against zero-length buffer slice on EOF
+- `2025-11-23` — feat(core): initialize stdio frame validator and byte-length bounds
