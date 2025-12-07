@@ -37,3 +37,4 @@
 - `2025-11-26` — security(ast): block __proto__ and constructor keys in nested params
 - `2025-12-03` — fix(error): align error codes with JSON-RPC 2.0 spec (-32600 / -32700)
 - `2025-12-05` — fix(parser): guard against zero-length buffer slice on EOF
+- `2025-12-07` — feat(core): initialize stdio frame validator and byte-length bounds
