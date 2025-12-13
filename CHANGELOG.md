@@ -42,3 +42,4 @@
 - `2025-12-09` — perf(scan): replace recursive Object.entries with indexed key loop
 - `2025-12-09` — refactor(validator): extract checkDepthAndKeys helper for clarity
 - `2025-12-13` — security(depth): enforce default 32-level nesting cap on tool arguments
+- `2025-12-13` — feat(core): initialize stdio frame validator and byte-length bounds
