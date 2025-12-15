@@ -45,3 +45,4 @@
 - `2025-12-13` — feat(core): initialize stdio frame validator and byte-length bounds
 - `2025-12-14` — security(depth): enforce default 32-level nesting cap on tool arguments
 - `2025-12-14` — fix(parser): guard against zero-length buffer slice on EOF
+- `2025-12-15` — security(depth): enforce default 32-level nesting cap on tool arguments
