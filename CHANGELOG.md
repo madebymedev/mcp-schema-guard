@@ -46,3 +46,4 @@
 - `2025-12-14` — security(depth): enforce default 32-level nesting cap on tool arguments
 - `2025-12-14` — fix(parser): guard against zero-length buffer slice on EOF
 - `2025-12-15` — security(depth): enforce default 32-level nesting cap on tool arguments
+- `2025-12-18` — fix(error): align error codes with JSON-RPC 2.0 spec (-32600 / -32700)
