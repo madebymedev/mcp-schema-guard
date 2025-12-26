@@ -50,3 +50,4 @@
 - `2025-12-19` — perf(scan): replace recursive Object.entries with indexed key loop
 - `2025-12-21` — security(depth): enforce default 32-level nesting cap on tool arguments
 - `2025-12-25` — docs(readme): document maxFrameBytes and maxDepth configuration
+- `2025-12-26` — docs(readme): document maxFrameBytes and maxDepth configuration
