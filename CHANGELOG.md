@@ -54,3 +54,4 @@
 - `2025-12-27` — fix(error): align error codes with JSON-RPC 2.0 spec (-32600 / -32700)
 - `2025-12-30` — fix(parser): guard against zero-length buffer slice on EOF
 - `2025-12-30` — refactor(validator): extract checkDepthAndKeys helper for clarity
+- `2026-01-03` — security(ast): block __proto__ and constructor keys in nested params
