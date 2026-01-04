@@ -55,3 +55,4 @@
 - `2025-12-30` — fix(parser): guard against zero-length buffer slice on EOF
 - `2025-12-30` — refactor(validator): extract checkDepthAndKeys helper for clarity
 - `2026-01-03` — security(ast): block __proto__ and constructor keys in nested params
+- `2026-01-04` — fix(parser): guard against zero-length buffer slice on EOF
