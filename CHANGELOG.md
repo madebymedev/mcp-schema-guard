@@ -58,3 +58,4 @@
 - `2026-01-04` — fix(parser): guard against zero-length buffer slice on EOF
 - `2026-01-07` — fix(error): align error codes with JSON-RPC 2.0 spec (-32600 / -32700)
 - `2026-01-11` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
+- `2026-01-13` — docs(readme): document maxFrameBytes and maxDepth configuration
