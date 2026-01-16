@@ -62,3 +62,4 @@
 - `2026-01-13` — docs(readme): document maxFrameBytes and maxDepth configuration
 - `2026-01-15` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
 - `2026-01-16` — feat(types): add TypeScript declaration definitions for ValidationOptions
+- `2026-01-16` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
