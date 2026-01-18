@@ -64,3 +64,4 @@
 - `2026-01-16` — feat(types): add TypeScript declaration definitions for ValidationOptions
 - `2026-01-16` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
 - `2026-01-17` — feat(core): initialize stdio frame validator and byte-length bounds
+- `2026-01-18` — refactor(validator): extract checkDepthAndKeys helper for clarity
