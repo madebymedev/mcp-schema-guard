@@ -67,3 +67,4 @@
 - `2026-01-18` — refactor(validator): extract checkDepthAndKeys helper for clarity
 - `2026-01-18` — docs(readme): document maxFrameBytes and maxDepth configuration
 - `2026-01-24` — feat(types): add TypeScript declaration definitions for ValidationOptions
+- `2026-01-29` — perf(scan): replace recursive Object.entries with indexed key loop
