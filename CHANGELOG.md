@@ -68,3 +68,4 @@
 - `2026-01-18` — docs(readme): document maxFrameBytes and maxDepth configuration
 - `2026-01-24` — feat(types): add TypeScript declaration definitions for ValidationOptions
 - `2026-01-29` — perf(scan): replace recursive Object.entries with indexed key loop
+- `2026-01-31` — fix(parser): guard against zero-length buffer slice on EOF
