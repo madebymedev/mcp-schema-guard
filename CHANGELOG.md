@@ -73,3 +73,4 @@
 - `2026-02-04` — feat(core): initialize stdio frame validator and byte-length bounds
 - `2026-02-09` — security(depth): enforce default 32-level nesting cap on tool arguments
 - `2026-02-09` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
+- `2026-02-10` — docs(readme): document maxFrameBytes and maxDepth configuration
