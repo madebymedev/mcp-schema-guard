@@ -75,3 +75,4 @@
 - `2026-02-09` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
 - `2026-02-10` — docs(readme): document maxFrameBytes and maxDepth configuration
 - `2026-02-11` — fix(error): align error codes with JSON-RPC 2.0 spec (-32600 / -32700)
+- `2026-02-11` — refactor(validator): extract checkDepthAndKeys helper for clarity
