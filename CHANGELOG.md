@@ -77,3 +77,4 @@
 - `2026-02-11` — fix(error): align error codes with JSON-RPC 2.0 spec (-32600 / -32700)
 - `2026-02-11` — refactor(validator): extract checkDepthAndKeys helper for clarity
 - `2026-02-12` — perf(scan): replace recursive Object.entries with indexed key loop
+- `2026-02-13` — feat(types): add TypeScript declaration definitions for ValidationOptions
