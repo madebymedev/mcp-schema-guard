@@ -78,3 +78,4 @@
 - `2026-02-11` — refactor(validator): extract checkDepthAndKeys helper for clarity
 - `2026-02-12` — perf(scan): replace recursive Object.entries with indexed key loop
 - `2026-02-13` — feat(types): add TypeScript declaration definitions for ValidationOptions
+- `2026-02-15` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
