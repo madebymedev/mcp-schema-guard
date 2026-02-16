@@ -80,3 +80,4 @@
 - `2026-02-13` — feat(types): add TypeScript declaration definitions for ValidationOptions
 - `2026-02-15` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
 - `2026-02-16` — perf(scan): replace recursive Object.entries with indexed key loop
+- `2026-02-16` — feat(types): add TypeScript declaration definitions for ValidationOptions
