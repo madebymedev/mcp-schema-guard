@@ -84,3 +84,4 @@
 - `2026-02-20` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
 - `2026-03-01` — refactor(validator): extract checkDepthAndKeys helper for clarity
 - `2026-03-03` — feat(core): initialize stdio frame validator and byte-length bounds
+- `2026-03-05` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
