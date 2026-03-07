@@ -85,3 +85,4 @@
 - `2026-03-01` — refactor(validator): extract checkDepthAndKeys helper for clarity
 - `2026-03-03` — feat(core): initialize stdio frame validator and byte-length bounds
 - `2026-03-05` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
+- `2026-03-07` — chore(release): bump package version and update changelog
