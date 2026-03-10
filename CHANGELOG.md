@@ -88,3 +88,4 @@
 - `2026-03-07` — chore(release): bump package version and update changelog
 - `2026-03-08` — refactor(validator): extract checkDepthAndKeys helper for clarity
 - `2026-03-10` — chore(release): bump package version and update changelog
+- `2026-03-10` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
