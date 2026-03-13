@@ -89,3 +89,4 @@
 - `2026-03-08` — refactor(validator): extract checkDepthAndKeys helper for clarity
 - `2026-03-10` — chore(release): bump package version and update changelog
 - `2026-03-10` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
+- `2026-03-13` — security(depth): enforce default 32-level nesting cap on tool arguments
