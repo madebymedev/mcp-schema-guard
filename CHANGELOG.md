@@ -93,3 +93,4 @@
 - `2026-03-13` — security(depth): enforce default 32-level nesting cap on tool arguments
 - `2026-03-16` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
 - `2026-03-18` — feat(core): initialize stdio frame validator and byte-length bounds
+- `2026-03-18` — perf(scan): replace recursive Object.entries with indexed key loop
