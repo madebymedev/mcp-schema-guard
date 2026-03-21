@@ -95,3 +95,4 @@
 - `2026-03-18` — feat(core): initialize stdio frame validator and byte-length bounds
 - `2026-03-18` — perf(scan): replace recursive Object.entries with indexed key loop
 - `2026-03-21` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
+- `2026-03-21` — refactor(validator): extract checkDepthAndKeys helper for clarity
