@@ -94,3 +94,4 @@
 - `2026-03-16` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
 - `2026-03-18` — feat(core): initialize stdio frame validator and byte-length bounds
 - `2026-03-18` — perf(scan): replace recursive Object.entries with indexed key loop
+- `2026-03-21` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
