@@ -96,3 +96,4 @@
 - `2026-03-18` — perf(scan): replace recursive Object.entries with indexed key loop
 - `2026-03-21` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
 - `2026-03-21` — refactor(validator): extract checkDepthAndKeys helper for clarity
+- `2026-03-25` — fix(parser): guard against zero-length buffer slice on EOF
