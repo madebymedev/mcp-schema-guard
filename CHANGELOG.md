@@ -100,3 +100,4 @@
 - `2026-04-03` — feat(types): add TypeScript declaration definitions for ValidationOptions
 - `2026-04-04` — security(ast): block __proto__ and constructor keys in nested params
 - `2026-04-04` — refactor(validator): extract checkDepthAndKeys helper for clarity
+- `2026-04-11` — fix(parser): guard against zero-length buffer slice on EOF
