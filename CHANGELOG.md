@@ -102,3 +102,4 @@
 - `2026-04-04` — refactor(validator): extract checkDepthAndKeys helper for clarity
 - `2026-04-11` — fix(parser): guard against zero-length buffer slice on EOF
 - `2026-04-14` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
+- `2026-04-17` — refactor(validator): extract checkDepthAndKeys helper for clarity
