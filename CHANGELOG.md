@@ -105,3 +105,4 @@
 - `2026-04-17` — refactor(validator): extract checkDepthAndKeys helper for clarity
 - `2026-04-21` — fix(error): align error codes with JSON-RPC 2.0 spec (-32600 / -32700)
 - `2026-04-22` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
+- `2026-04-22` — security(depth): enforce default 32-level nesting cap on tool arguments
