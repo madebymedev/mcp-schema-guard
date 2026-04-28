@@ -108,3 +108,4 @@
 - `2026-04-22` — security(depth): enforce default 32-level nesting cap on tool arguments
 - `2026-04-23` — feat(types): add TypeScript declaration definitions for ValidationOptions
 - `2026-04-28` — fix(parser): guard against zero-length buffer slice on EOF
+- `2026-04-28` — refactor(validator): extract checkDepthAndKeys helper for clarity
