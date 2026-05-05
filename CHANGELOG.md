@@ -111,3 +111,4 @@
 - `2026-04-28` — refactor(validator): extract checkDepthAndKeys helper for clarity
 - `2026-05-03` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
 - `2026-05-04` — fix(parser): guard against zero-length buffer slice on EOF
+- `2026-05-05` — fix(error): align error codes with JSON-RPC 2.0 spec (-32600 / -32700)
