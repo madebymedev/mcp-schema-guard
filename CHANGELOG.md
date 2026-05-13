@@ -116,3 +116,4 @@
 - `2026-05-07` — fix(parser): guard against zero-length buffer slice on EOF
 - `2026-05-09` — security(depth): enforce default 32-level nesting cap on tool arguments
 - `2026-05-12` — security(depth): enforce default 32-level nesting cap on tool arguments
+- `2026-05-13` — security(ast): block __proto__ and constructor keys in nested params
