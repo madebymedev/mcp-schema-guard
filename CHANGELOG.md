@@ -121,3 +121,4 @@
 - `2026-05-15` — security(ast): block __proto__ and constructor keys in nested params
 - `2026-05-16` — chore(release): bump package version and update changelog
 - `2026-05-17` — fix(parser): guard against zero-length buffer slice on EOF
+- `2026-05-18` — feat(types): add TypeScript declaration definitions for ValidationOptions
