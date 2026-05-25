@@ -126,3 +126,4 @@
 - `2026-05-19` — chore(release): bump package version and update changelog
 - `2026-05-24` — chore(release): bump package version and update changelog
 - `2026-05-25` — security(ast): block __proto__ and constructor keys in nested params
+- `2026-05-25` — security(ast): block __proto__ and constructor keys in nested params
