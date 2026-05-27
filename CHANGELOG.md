@@ -128,3 +128,4 @@
 - `2026-05-25` — security(ast): block __proto__ and constructor keys in nested params
 - `2026-05-25` — security(ast): block __proto__ and constructor keys in nested params
 - `2026-05-27` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
+- `2026-05-27` — refactor(validator): extract checkDepthAndKeys helper for clarity
