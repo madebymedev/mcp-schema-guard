@@ -133,3 +133,4 @@
 - `2026-05-30` — feat(types): add TypeScript declaration definitions for ValidationOptions
 - `2026-05-31` — security(ast): block __proto__ and constructor keys in nested params
 - `2026-06-03` — security(ast): block __proto__ and constructor keys in nested params
+- `2026-06-05` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
