@@ -138,3 +138,4 @@
 - `2026-06-16` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
 - `2026-06-16` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
 - `2026-06-22` — chore(release): bump package version and update changelog
+- `2026-06-25` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
