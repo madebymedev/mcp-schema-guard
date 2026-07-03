@@ -142,3 +142,4 @@
 - `2026-06-25` — fix(error): align error codes with JSON-RPC 2.0 spec (-32600 / -32700)
 - `2026-06-26` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
 - `2026-07-03` — chore(release): bump package version and update changelog
+- `2026-07-03` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
