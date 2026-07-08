@@ -146,3 +146,4 @@
 - `2026-07-04` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
 - `2026-07-07` — feat(core): initialize stdio frame validator and byte-length bounds
 - `2026-07-08` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
+- `2026-07-08` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
