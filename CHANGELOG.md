@@ -149,3 +149,4 @@
 - `2026-07-08` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
 - `2026-07-11` — security(depth): enforce default 32-level nesting cap on tool arguments
 - `2026-07-12` — security(ast): block __proto__ and constructor keys in nested params
+- `2026-07-12` — feat(core): initialize stdio frame validator and byte-length bounds
