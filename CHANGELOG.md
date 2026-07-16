@@ -150,3 +150,4 @@
 - `2026-07-11` — security(depth): enforce default 32-level nesting cap on tool arguments
 - `2026-07-12` — security(ast): block __proto__ and constructor keys in nested params
 - `2026-07-12` — feat(core): initialize stdio frame validator and byte-length bounds
+- `2026-07-16` — security(ast): block __proto__ and constructor keys in nested params
