@@ -152,3 +152,4 @@
 - `2026-07-12` — feat(core): initialize stdio frame validator and byte-length bounds
 - `2026-07-16` — security(ast): block __proto__ and constructor keys in nested params
 - `2026-07-20` — security(ast): block __proto__ and constructor keys in nested params
+- `2026-07-22` — chore(release): bump package version and update changelog
