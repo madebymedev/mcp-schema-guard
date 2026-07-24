@@ -154,3 +154,4 @@
 - `2026-07-20` — security(ast): block __proto__ and constructor keys in nested params
 - `2026-07-22` — chore(release): bump package version and update changelog
 - `2026-07-24` — feat(types): add TypeScript declaration definitions for ValidationOptions
+- `2026-07-24` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
