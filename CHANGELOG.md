@@ -159,3 +159,4 @@
 - `2026-07-29` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
 - `2026-08-14` — feat(types): add TypeScript declaration definitions for ValidationOptions
 - `2026-08-17` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
+- `2026-08-19` — chore(release): bump package version and update changelog
