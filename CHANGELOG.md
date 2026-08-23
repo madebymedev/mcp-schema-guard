@@ -164,3 +164,4 @@
 - `2026-08-21` — feat(types): add TypeScript declaration definitions for ValidationOptions
 - `2026-08-21` — refactor(validator): extract checkDepthAndKeys helper for clarity
 - `2026-08-23` — refactor(validator): extract checkDepthAndKeys helper for clarity
+- `2026-08-23` — fix(error): align error codes with JSON-RPC 2.0 spec (-32600 / -32700)
