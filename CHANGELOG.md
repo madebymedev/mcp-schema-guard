@@ -163,3 +163,4 @@
 - `2026-08-19` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
 - `2026-08-21` — feat(types): add TypeScript declaration definitions for ValidationOptions
 - `2026-08-21` — refactor(validator): extract checkDepthAndKeys helper for clarity
+- `2026-08-23` — refactor(validator): extract checkDepthAndKeys helper for clarity
