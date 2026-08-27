@@ -169,3 +169,4 @@
 - `2026-08-25` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
 - `2026-08-26` — chore(release): bump package version and update changelog
 - `2026-08-26` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
+- `2026-08-27` — security(ast): block __proto__ and constructor keys in nested params
