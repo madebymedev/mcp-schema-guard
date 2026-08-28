@@ -171,3 +171,4 @@
 - `2026-08-26` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
 - `2026-08-27` — security(ast): block __proto__ and constructor keys in nested params
 - `2026-08-28` — docs(readme): document maxFrameBytes and maxDepth configuration
+- `2026-08-28` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
