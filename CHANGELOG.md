@@ -173,3 +173,4 @@
 - `2026-08-28` — docs(readme): document maxFrameBytes and maxDepth configuration
 - `2026-08-28` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
 - `2026-08-29` — docs(readme): document maxFrameBytes and maxDepth configuration
+- `2026-09-01` — chore(release): bump package version and update changelog
