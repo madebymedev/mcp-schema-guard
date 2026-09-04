@@ -175,3 +175,4 @@
 - `2026-08-29` — docs(readme): document maxFrameBytes and maxDepth configuration
 - `2026-09-01` — chore(release): bump package version and update changelog
 - `2026-09-02` — fix(parser): guard against zero-length buffer slice on EOF
+- `2026-09-04` — chore(release): bump package version and update changelog
