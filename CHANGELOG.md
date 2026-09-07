@@ -178,3 +178,4 @@
 - `2026-09-04` — chore(release): bump package version and update changelog
 - `2026-09-04` — refactor(validator): extract checkDepthAndKeys helper for clarity
 - `2026-09-07` — fix(parser): guard against zero-length buffer slice on EOF
+- `2026-09-07` — fix(error): align error codes with JSON-RPC 2.0 spec (-32600 / -32700)
