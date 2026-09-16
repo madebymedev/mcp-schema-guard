@@ -182,3 +182,4 @@
 - `2026-09-10` — security(depth): enforce default 32-level nesting cap on tool arguments
 - `2026-09-11` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
 - `2026-09-14` — docs(readme): document maxFrameBytes and maxDepth configuration
+- `2026-09-16` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
