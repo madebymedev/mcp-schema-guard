@@ -183,3 +183,4 @@
 - `2026-09-11` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
 - `2026-09-14` — docs(readme): document maxFrameBytes and maxDepth configuration
 - `2026-09-16` — fix(buffer): handle UTF-8 multibyte string length calculation accurately
+- `2026-09-17` — security(ast): block __proto__ and constructor keys in nested params
