@@ -187,3 +187,4 @@
 - `2026-09-18` — security(depth): enforce default 32-level nesting cap on tool arguments
 - `2026-09-21` — perf(scan): replace recursive Object.entries with indexed key loop
 - `2026-09-27` — perf(scan): replace recursive Object.entries with indexed key loop
+- `2026-09-29` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
