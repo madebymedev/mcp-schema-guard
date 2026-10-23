@@ -199,3 +199,4 @@
 - `2026-10-16` — feat(core): initialize stdio frame validator and byte-length bounds
 - `2026-10-22` — refactor(validator): extract checkDepthAndKeys helper for clarity
 - `2026-10-23` — fix(error): align error codes with JSON-RPC 2.0 spec (-32600 / -32700)
+- `2026-10-23` — chore(release): bump package version and update changelog
