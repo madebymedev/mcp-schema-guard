@@ -203,3 +203,4 @@
 - `2026-10-24` — security(depth): enforce default 32-level nesting cap on tool arguments
 - `2026-10-24` — security(depth): enforce default 32-level nesting cap on tool arguments
 - `2026-10-26` — docs(readme): document maxFrameBytes and maxDepth configuration
+- `2026-10-29` — chore(release): bump package version and update changelog
