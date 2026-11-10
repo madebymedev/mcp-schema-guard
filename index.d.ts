@@ -15,3 +15,5 @@ export function validateJsonRpcFrame(
 
 export const MAX_DEFAULT_DEPTH: number;
 export const MAX_DEFAULT_FRAME_BYTES: number;
+
+export type JsonRpcPrimitive = string | number | boolean | null;
