@@ -206,3 +206,4 @@
 - `2026-10-29` — chore(release): bump package version and update changelog
 - `2026-11-05` — docs(readme): document maxFrameBytes and maxDepth configuration
 - `2026-11-10` — refactor(validator): extract checkDepthAndKeys helper for clarity
+- `2026-11-12` — fix(error): align error codes with JSON-RPC 2.0 spec (-32600 / -32700)
