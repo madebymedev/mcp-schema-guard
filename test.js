@@ -17,3 +17,6 @@ assert.throws(() => {
 }, FrameValidationError);
 
 console.log('All frame validation tests passed.');
+
+// Verify prototype pollution rejection
+assert.throws(() => validateJsonRpcFrame('{"jsonrpc":"2.0","params":{"__proto__":{"polluted":true}}}'), FrameValidationError);
