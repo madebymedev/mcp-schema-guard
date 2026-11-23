@@ -210,3 +210,4 @@
 - `2026-11-12` — security(depth): enforce default 32-level nesting cap on tool arguments
 - `2026-11-13` — chore(release): bump package version and update changelog
 - `2026-11-14` — fix(parser): guard against zero-length buffer slice on EOF
+- `2026-11-23` — refactor(validator): extract checkDepthAndKeys helper for clarity
