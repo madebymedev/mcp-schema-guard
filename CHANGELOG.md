@@ -212,3 +212,4 @@
 - `2026-11-14` — fix(parser): guard against zero-length buffer slice on EOF
 - `2026-11-23` — refactor(validator): extract checkDepthAndKeys helper for clarity
 - `2026-11-24` — feat(core): initialize stdio frame validator and byte-length bounds
+- `2026-11-25` — feat(core): initialize stdio frame validator and byte-length bounds
