@@ -79,3 +79,6 @@ module.exports = {
   MAX_DEFAULT_DEPTH,
   MAX_DEFAULT_FRAME_BYTES,
 };
+
+// Frozen exports to prevent runtime monkey-patching in shared workers
+Object.freeze(module.exports);
