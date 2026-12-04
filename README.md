@@ -32,3 +32,5 @@ const frame = validateJsonRpcFrame(rawStdioLine, {
 ## License
 
 MIT
+
+Zero runtime dependencies. Tested on Node.js 18, 20, and 22 LTS.
