@@ -214,3 +214,4 @@
 - `2026-11-24` — feat(core): initialize stdio frame validator and byte-length bounds
 - `2026-11-25` — feat(core): initialize stdio frame validator and byte-length bounds
 - `2026-12-01` — test(unit): add regression assertions for JSON-RPC 2.0 version tag
+- `2026-12-04` — feat(types): add TypeScript declaration definitions for ValidationOptions
