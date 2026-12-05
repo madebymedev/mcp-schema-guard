@@ -1,6 +1,6 @@
 {
   "name": "mcp-schema-guard",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "description": "Zero-dependency JSON-RPC 2.0 and MCP stdio transport frame validator and schema sanitizer",
   "main": "index.js",
   "types": "index.d.ts",
